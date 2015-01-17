@@ -12,7 +12,7 @@
 
 **/closecells** - Cierra las puertas de las celdas. (Solo mapas compatibles)  
 
-**/lockcells ** - Bloquea las puertas de las celdas. Los Warden no podrán abrirlas.  
+**/lockcells** - Bloquea las puertas de las celdas. Los Warden no podrán abrirlas.  
 
 **/unlockcells** - Desbloquea las puertas de las celdas.  
 
@@ -28,7 +28,7 @@
 
 **/cancel** - Cancela y revierte cualquier cambio pedido por el Warden.  
 
-**/lw ** - Bloquea al Warden para que sea tomado por cualquier guardia.  
+**/lw** - Bloquea al Warden para que sea tomado por cualquier guardia.  
 
 **/ulw** - desbloquea al Warden para que pueda ser tomado por cualquier guardia.  
 
