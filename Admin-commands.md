@@ -6,7 +6,6 @@
 **/denylr** - Limpia todos los Last Request en lista de espera y resetea el sistema.  
 **/opencells** - Abre las puertas de las celdas. (Solo mapas compatibles)  
 **/closecells** - Cierra las puertas de las celdas. (Solo mapas compatibles)  
-
 **/lockcells** - Bloquea las puertas de las celdas. Los Warden no podrán abrirlas.  
 **/unlockcells** - Desbloquea las puertas de las celdas.  
 **/forcewarden "nick"** - Fuerza a un Warden al azar entre los jugadores. (Nick = Jugador al que se le dará Warden)  
