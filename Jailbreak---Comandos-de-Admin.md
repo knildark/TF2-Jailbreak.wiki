@@ -1,4 +1,4 @@
-##**Comandos de Moderador  **  
+###**Comandos de Moderador  **  
 
 **/rw** - Remueve el Warden jugador actual que sea Warden.  
 
@@ -34,7 +34,7 @@
 
 ***
 
-## **Comandos de Admin **
+### **Comandos de Admin **
 
 **/mark** - Marca a un jugador como Freekiller  
 
